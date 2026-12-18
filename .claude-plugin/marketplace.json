@@ -1,0 +1,11 @@
+{
+  "name": "claude-tema-espaco",
+  "owner": { "name": "edersoncassiano" },
+  "plugins": [
+    {
+      "name": "tema-espaco",
+      "source": "./",
+      "description": "Tema Espaço para o Claude Desktop: céu estrelado que reage ao Claude."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "tema-espaco",
+  "version": "0.1.0",
+  "description": "Tema Espaço: céu estrelado que entra em dobra espacial enquanto o Claude trabalha e solta estrelas cadentes quando ele termina.",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "repository": "https://github.com/edersoncassiano/claude-tema-espaco"
+}
